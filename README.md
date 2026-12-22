@@ -8,7 +8,21 @@ I combine hands-on backend and full-stack delivery with business analysis, syste
 
 I collaborate directly with business owners, managers, operations, product and design, sales and marketing, suppliers and engineering teams—turning operational needs into clear technical decisions and maintainable software.
 
-[Greenwall Business Systems](https://greenwallbusiness.com/) · [Portfolio](https://greenwallbusiness.com/nik/) · [Work & Case Studies](https://greenwallbusiness.com/case-studies/) · [LinkedIn](https://www.linkedin.com/in/n-nenkov/) · [Official CV](https://docs.google.com/document/d/e/2PACX-1vST3UglmEsgl2SYctLW2VFs_vrJQ7D4ftVcLq7DklI_CmNSgNn1UicfV5AfvSVL2ataOO5l0K5y-15Y/pub) · [XING](https://www.xing.com/profile/Nik_Nenkov091625/web_profiles) · [Jobicy](https://jobicy.com/u/id76953) · [Upstaff](https://upstaff.com/profile/100-323-054-nikolay-n-senior-full-stack-developer-javaspring-react-typescript-founder-greenwall-business-systems)
+I’m open to permanent roles and freelance projects. For software architecture, development and consulting contracts, [contact Greenwall](mailto:nik@greenwallbusiness.com).
+
+<p>
+<a href="https://greenwallbusiness.com/"><img src="./assets/profiles/greenwall-0.png" height="42" alt="Greenwall Business Systems"></a>
+<a href="https://greenwallbusiness.com/nik/"><img src="./assets/profiles/greenwall-1.png" height="42" alt="Portfolio"></a>
+<a href="https://greenwallbusiness.com/case-studies/"><img src="./assets/profiles/greenwall-2.png" height="42" alt="Work &amp; Case Studies"></a>
+<a href="https://greenwallbusiness.com/contract/"><img src="./assets/profiles/greenwall-3.png" height="42" alt="B2B contracts"></a>
+<a href="https://www.linkedin.com/in/n-nenkov/"><img src="./assets/profiles/linkedin-4.png" height="42" alt="LinkedIn"></a>
+<a href="https://jobicy.com/u/id76953"><img src="./assets/profiles/jobicy-5.png" height="42" alt="Jobicy"></a>
+<a href="https://upstaff.com/profile/100-323-054-nikolay-n-senior-full-stack-developer-javaspring-react-typescript-founder-greenwall-business-systems"><img src="./assets/profiles/upstaff-6.png" height="42" alt="Upstaff"></a>
+<a href="https://www.freelancer.com/u/nnenkov91"><img src="./assets/profiles/freelancer-7.png" height="42" alt="Freelancer.com"></a>
+<a href="https://drive.google.com/file/d/1QbHYBu0F2ahyDOM3zErVBu9sD-zjYo4k/view?usp=drivesdk"><img src="./assets/profiles/greenwall-8.png" height="42" alt="Official CV"></a>
+<a href="https://drive.google.com/file/d/1md8Yj3bEHaMDmdFyUm3JDEMcy-6TJvIt/view?usp=drivesdk"><img src="./assets/profiles/greenwall-9.png" height="42" alt="CV (BG)"></a>
+<a href="https://www.xing.com/profile/Nik_Nenkov091625/web_profiles"><img src="./assets/profiles/xing-10.png" height="42" alt="XING"></a>
+</p>
 
 This is not a CV or a corporate brochure. It is also a personal record of my relationship with computers, learning, sharing knowledge and the people I met along the way.
 
@@ -50,32 +64,32 @@ These repositories are clean, public snapshots of examples I first used to learn
 
 ### Java and JVM
 
-- [Spring Boot library](https://github.com/bg3dh4jh6m/tutoring-spring-boot-library) — REST, persistence and testing
-- [Java REST API](https://github.com/bg3dh4jh6m/tutoring-java-rest-api) — layered API design
-- [Java algorithms](https://github.com/bg3dh4jh6m/tutoring-java-algorithms) — expressions, trees and problem solving
-- [Java memoization](https://github.com/bg3dh4jh6m/tutoring-java-memoization) — dynamic programming
-- [Java console exercises](https://github.com/bg3dh4jh6m/tutoring-java-console) — introductory and intermediate practice
-- [JavaFX with Spring](https://github.com/bg3dh4jh6m/tutoring-javafx-spring) — desktop UI and persistence
-- [JavaFX starter](https://github.com/bg3dh4jh6m/tutoring-javafx-starter) — desktop application foundations
+- [Spring Boot library](https://github.com/n-nenkov/tutoring-spring-boot-library) — REST, persistence and testing
+- [Java REST API](https://github.com/n-nenkov/tutoring-java-rest-api) — layered API design
+- [Java algorithms](https://github.com/n-nenkov/tutoring-java-algorithms) — expressions, trees and problem solving
+- [Java memoization](https://github.com/n-nenkov/tutoring-java-memoization) — dynamic programming
+- [Java console exercises](https://github.com/n-nenkov/tutoring-java-console) — introductory and intermediate practice
+- [JavaFX with Spring](https://github.com/n-nenkov/tutoring-javafx-spring) — desktop UI and persistence
+- [JavaFX starter](https://github.com/n-nenkov/tutoring-javafx-starter) — desktop application foundations
 
 ### Web development
 
-- [React SPA](https://github.com/bg3dh4jh6m/tutoring-react-spa) — component-based frontend development
-- [Angular SPA](https://github.com/bg3dh4jh6m/tutoring-angular-spa) — a historical Angular application exercise
-- [Angular API usage](https://github.com/bg3dh4jh6m/tutoring-angular-api-usage) — consuming public APIs safely
-- [Angular starter](https://github.com/bg3dh4jh6m/tutoring-angular-starter) — modern Angular foundations
-- [Vue component demo](https://github.com/bg3dh4jh6m/tutoring-vue-component-demo) — interactive component design
-- [Django REST API](https://github.com/bg3dh4jh6m/tutoring-django-rest-api) — Python API fundamentals
-- [AJAX fundamentals](https://github.com/bg3dh4jh6m/tutoring-ajax-fundamentals) — asynchronous browser requests
-- [Selenium introduction](https://github.com/bg3dh4jh6m/tutoring-selenium-intro) — browser automation and testing
+- [React SPA](https://github.com/n-nenkov/tutoring-react-spa) — component-based frontend development
+- [Angular SPA](https://github.com/n-nenkov/tutoring-angular-spa) — a historical Angular application exercise
+- [Angular API usage](https://github.com/n-nenkov/tutoring-angular-api-usage) — consuming public APIs safely
+- [Angular starter](https://github.com/n-nenkov/tutoring-angular-starter) — modern Angular foundations
+- [Vue component demo](https://github.com/n-nenkov/tutoring-vue-component-demo) — interactive component design
+- [Django REST API](https://github.com/n-nenkov/tutoring-django-rest-api) — Python API fundamentals
+- [AJAX fundamentals](https://github.com/n-nenkov/tutoring-ajax-fundamentals) — asynchronous browser requests
+- [Selenium introduction](https://github.com/n-nenkov/tutoring-selenium-intro) — browser automation and testing
 
 ### Systems, infrastructure and foundations
 
-- [Go API starter](https://github.com/bg3dh4jh6m/tutoring-go-api-starter) — Gin, GORM and PostgreSQL
-- [C++ fundamentals](https://github.com/bg3dh4jh6m/tutoring-cpp-fundamentals) — language basics and console practice
-- [C++ MQTT CLI](https://github.com/bg3dh4jh6m/tutoring-cpp-mqtt-cli) — command-line and messaging foundations
-- [Terraform modules](https://github.com/bg3dh4jh6m/tutoring-terraform-modules) — reusable infrastructure concepts
-- [Visual Basic fundamentals](https://github.com/bg3dh4jh6m/tutoring-vb-fundamentals) — desktop programming foundations
+- [Go API starter](https://github.com/n-nenkov/tutoring-go-api-starter) — Gin, GORM and PostgreSQL
+- [C++ fundamentals](https://github.com/n-nenkov/tutoring-cpp-fundamentals) — language basics and console practice
+- [C++ MQTT CLI](https://github.com/n-nenkov/tutoring-cpp-mqtt-cli) — command-line and messaging foundations
+- [Terraform modules](https://github.com/n-nenkov/tutoring-terraform-modules) — reusable infrastructure concepts
+- [Visual Basic fundamentals](https://github.com/n-nenkov/tutoring-vb-fundamentals) — desktop programming foundations
 
 ## Contact
 
