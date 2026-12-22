@@ -1,12 +1,14 @@
 ﻿# NIKOLAY (NIK) NENKOV
 
-### Business Technology Consultant | Full-Stack Developer
+### Senior Full-Stack Developer | Java/Spring, React, TypeScript
+
+16+ years building software as consultant, teacher and freelancer · 8+ years with international companies
 
 I combine hands-on backend and full-stack delivery with business analysis, systems integration and technical direction. My work spans Java and Spring, React, TypeScript and SCSS, APIs, data, automated testing, cloud delivery and production diagnostics.
 
 I collaborate directly with business owners, managers, operations, product and design, sales and marketing, suppliers and engineering teams—turning operational needs into clear technical decisions and maintainable software.
 
-[Greenwall Business Systems](https://greenwallbusiness.com/) · [Portfolio](https://greenwallbusiness.com/nik/) · [Work & Case Studies](https://greenwallbusiness.com/case-studies/) · [LinkedIn](https://www.linkedin.com/in/n-nenkov/) · [Official CV](https://docs.google.com/document/d/e/2PACX-1vST3UglmEsgl2SYctLW2VFs_vrJQ7D4ftVcLq7DklI_CmNSgNn1UicfV5AfvSVL2ataOO5l0K5y-15Y/pub) · [XING](https://www.xing.com/profile/Nik_Nenkov091625/web_profiles) · [Jobicy](https://jobicy.com/u/id76953)
+[Greenwall Business Systems](https://greenwallbusiness.com/) · [Portfolio](https://greenwallbusiness.com/nik/) · [Work & Case Studies](https://greenwallbusiness.com/case-studies/) · [LinkedIn](https://www.linkedin.com/in/n-nenkov/) · [Official CV](https://docs.google.com/document/d/e/2PACX-1vST3UglmEsgl2SYctLW2VFs_vrJQ7D4ftVcLq7DklI_CmNSgNn1UicfV5AfvSVL2ataOO5l0K5y-15Y/pub) · [XING](https://www.xing.com/profile/Nik_Nenkov091625/web_profiles) · [Jobicy](https://jobicy.com/u/id76953) · [Upstaff](https://upstaff.com/profile/100-323-054-nikolay-n-senior-full-stack-developer-javaspring-react-typescript-founder-greenwall-business-systems)
 
 This is not a CV or a corporate brochure. It is also a personal record of my relationship with computers, learning, sharing knowledge and the people I met along the way.
 
