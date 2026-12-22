@@ -59,7 +59,7 @@ I do not claim formal academic or pedagogical titles. **Tutor + Developer + Cons
 
 | Years | Organisation or practice | Work |
 | --- | --- | --- |
-| 2024–present | Greenwall Business Systems | Founder and consultant. Business systems, API integrations, automation and user training. **Projects through Greenwall** · KONTAKT-VN, Nexo and TopView. |
+| 2024–present | Greenwall Business Systems | Founder and consultant. Business systems, API integrations, automation and user training. |
 | 2024–2025 | PLAN A | Java backend features and regression tests for enterprise procurement. |
 | 2023–2024 | Blueberry | Go services, MQTT and Vue.js maps for GPS tracking of construction equipment. |
 | 2021–2023 | Codexio | Java services for traffic simulations, an Angular library for a mobile wallet and mentoring. |
