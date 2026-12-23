@@ -24,8 +24,8 @@ I build new systems, modernise established applications and integrate APIs. My w
 <a href="https://jobicy.com/u/id76953"><img src="./assets/profiles/jobicy-5.png" height="42" alt="Jobicy"></a>
 <a href="https://upstaff.com/profile/100-323-054-nikolay-n-senior-full-stack-developer-javaspring-react-typescript-founder-greenwall-business-systems"><img src="./assets/profiles/upstaff-6.png" height="42" alt="Upstaff"></a>
 <a href="https://www.freelancer.com/u/nnenkov91"><img src="./assets/profiles/freelancer-7.png" height="42" alt="Freelancer.com"></a>
-<a href="https://drive.google.com/file/d/1QbHYBu0F2ahyDOM3zErVBu9sD-zjYo4k/view?usp=drivesdk"><img src="./assets/profiles/greenwall-8.png" height="42" alt="Official CV"></a>
-<a href="https://drive.google.com/file/d/1md8Yj3bEHaMDmdFyUm3JDEMcy-6TJvIt/view?usp=drivesdk"><img src="./assets/profiles/greenwall-9.png" height="42" alt="CV (BG)"></a>
+<a href="https://drive.google.com/file/d/1VCyv2aSUdaKdrtPcxcFlqujwCQ3HMuJh/view"><img src="./assets/profiles/greenwall-8.png" height="42" alt="Official CV"></a>
+<a href="https://drive.google.com/file/d/1VCyv2aSUdaKdrtPcxcFlqujwCQ3HMuJh/view"><img src="./assets/profiles/greenwall-9.png" height="42" alt="CV (BG)"></a>
 <a href="https://www.xing.com/profile/Nik_Nenkov091625/web_profiles"><img src="./assets/profiles/xing-10.png" height="42" alt="XING"></a>
 </p>
 
@@ -49,7 +49,7 @@ I earned some of my first money by helping people understand and solve coursewor
 
 ## Real-world developing
 
-I am not only someone who tutors. I also have more than eight years of hands-on experience across large international organisations, cross-border product teams, major enterprise systems and several advanced startups. The timeline below connects each role with the work I did.
+I am not only someone who tutors. Within those 16+ years, I have more than eight years of hands-on experience across large international organisations, cross-border product teams, major enterprise systems and several advanced startups. The timeline below connects each role with the work I did.
 
 Most of that work has involved backend and full-stack development, APIs, integrations, databases and distributed systems. I have worked across Java/Spring services and React, TypeScript and SCSS interfaces while staying close to requirements, testing, delivery and production diagnosis. Software testing, data security and the reliability of data moving between systems have always interested me. MQTT is a good example: I used it in three real projects, two of them in substantial client environments.
 
